@@ -7,11 +7,6 @@ public class Main {
     }
 }
 
-class Alemon {
-    public void halloWelt() {
-        System.out.println("Hallo Welt!");
-    }
-}
 
 class Italiaano {
     public void ciaoMondo() {
